@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="JoanAyala.css">
+</head>
+
+<body>
+    <header>
+        <h1>Los 50 Mejores restaurantes del mundo</h1><hr>
+        <p>EDICION 2026</p>
+
+    </header>
+    <div class="layout">
+        <main>
+            
+            <div>
+                <h2>Estos son los 4 finalistas</h2>
+            <section class="arriba">
+                
+                <figure>
+                    <img src="img/etxebarri.webp">
+                    <figcaption>Asador Etxeban(Axpe, España)</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/gaggan.webp">
+                    <figcaption>Gaggan (Bangkok, Tailandia)</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/alchemist.webp">
+                    <figcaption>Alchemist (Copenhangue, Dinamarca)</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/quintonil.webp">
+                    <figcaption> Quintonil(Ciudad de Mexico, Mexico)</figcaption>
+                </figure>
+            </section>
+            </div>
+            <section class="abajo">
+                <form>
+
+                    <fieldset class="reservas">
+                        <h2>Reserva los mejores restaurantes 2026</h2>
+                        <label for="nombre">Nombre y apellidos</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Nombre y apellidos">
+                        <label for="correo">Correo electronico</label>
+                        <input type="email" id="correo" name="correo" placeholder="correo@dominio.com">
+                    </fieldset>
+                    <fieldset>
+                        <legend> Disponibilidad de Fecha</legend>
+                        <label for="fecha">Fecha de la reserva</label>
+                        <input type="date" id="fecha" name="fecha">
+                        <label for="restaurante">Restaurante</label>
+                        <select id="restaurante">
+                            <option>Asador Etxeban</option>
+                            <option>Gaggan</option>
+                            <option>Alchemist</option>
+                            <option>Quintonil</option>
+                        </select>
+                        <button type="submit">Ver disponibilidad</button>
+                    </fieldset>
+
+                </form>
+            </section>
+            
+        </main>
+        <aside>
+            <nav>
+                <h2>Elige uno</h2><hr>
+                <ul>
+                    <li><a href="#">Asador Etxeban</a></li>
+                    <li><a href="#">Gaggan</a></li>
+                    <li><a href="#">Alchemist</a></li>
+                    <li><a href="#">Quintonil</a></li>
+                </ul>
+            
+            </nav>
+            <section>
+                <h2>Descrubrelos...</h2>
+                </hr>
+                <figure>
+                    <video controls loop playsinline preload="metadata">
+                        <source src="video/Etxebarri.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>Asador Etxebarri</figcaption>
+                </figure>
+                <figure>
+                    <video controls loop playsinline preload="metadata">
+                        <source src="video/Quintonil.mp4" type="video/mp4">
+                    </video>
+                    <figcaption></figcaption>
+                </figure>
+            </section>
+        </aside>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,220 @@
+:root {
+    --chocolate: #2a1a14;
+    --chocolate-claro: #4a2f24;
+    --oro:#c9a24d;
+    --oro-claro:#f0e1b9;
+    --crema:#faf5ea;
+    --superficie: #ffffff;
+    --borde:#e6d9bd;
+    --fuente-titulo: 'Playfair Display', Georgia, serif;
+    --fuente-texto: 'Inter', system-ui, sans-serif;
+    --radio:14px;
+    --sombra: 0.6px 20px rgb(42 26 20 / 0.1)
+}
+*{
+    color: var(--coral);
+    text-decoration: none;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: var(--fuente-texto);
+    font-size: 1.0625rem;
+    color: #261915;
+    width: 1200px;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+header{
+    background: linear-gradient(var(--chocolate), var(--chocolate-claro));
+    font-family: inherit;
+    color: var(--oro-claro);
+    padding-top: 2.5rem;
+    padding-bottom: 2.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-radius: var(--radio);
+    text-align: center;
+    box-shadow: var(--sombra);
+    animation: animacion-titulo 4s ease;
+}
+@keyframes animacion-titulo {
+    from {
+        filter: opacity(0);
+    }
+    to {
+        filter: opacity(1);
+    }
+}
+header h1{
+    font-family: var(--fuente-titulo);
+    font-size: 3rem;
+}
+header p{
+    margin-top: 0.5rem;
+    color: var(--oro);
+    font-size: 0.95rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+}
+.layout{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: start;
+    margin-top: 1.5rem;
+}
+main, aside{
+    display: grid;
+    gap: 1.5rem;
+}
+main section, aside section{
+    padding: 1.5rem;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    background-color: var(--superficie);
+    box-shadow: var(--sombra);
+}
+h2{
+    margin-bottom: 1rem;
+    font-family: var(--fuente-titulo);
+    font-size: 1.5rem;
+}
+hr{
+    display: block;
+    width: 3rem;
+    height: 3px;
+    margin-top: 0.4rem;
+    margin-bottom: 0.8rem;
+    background-color: var(--oro);
+    border-radius: 2px;
+}
+.arriba{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap:1rem;
+
+}
+img{
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4/3;
+    filter: grayscale(0.2);
+
+}
+main figure{
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: var(--chocolate);
+    box-shadow: var(--sombra);
+    transition: transform 3s linear, filter 3s linear 1 ease;
+}
+
+main figure:hover {
+    transform: scale(1.2);
+    filter: grayscale(0);
+
+}
+main figcaption{
+    padding: 0.5rem;
+    color:var(--oro-claro);
+    font-weight: 600;
+    text-align: center;
+}
+form{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 0 auto;
+    gap:1rem;
+}
+label{
+    font-size: 0.9rem;
+    font-weight: 600;
+
+}
+input, select{
+    width: 100%;
+    height: 44px;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-right: 0.75rem;
+    padding-left: 0.75rem;
+    border-radius: 8px;
+    border: 1px solid #cdb98a;
+    background-color: var(--superficie);
+    font-family: inherit;
+    color: inherit;
+
+}
+form fieldset{
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-right: 1.25rem;
+    padding-left: 1.25rem;
+    border-radius: var(--radio);
+}
+form button{
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
+    border-radius: 999px;
+    background-color: var(--oro);
+    font-family: inherit;
+    color:var(--chocolate);
+    font-weight: 600;
+    transition: all 4s linear;
+
+}
+form button:hover{
+    background-color: var(--chocolate);
+    color: var(--oro-claro);
+}
+aside{
+    padding: 1.5rem;
+    border-radius: var(--radio);
+
+    color: var(--oro-claro);
+    box-shadow: var(--sombra);
+}
+nav{
+    display:grid;
+    gap:0.5rem;
+    background-color: var(--chocolate);
+    padding-bottom: 10px;
+}
+li{
+    display: block;
+    width: 100%;
+    height: 25%;
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+    padding-right: 1rem;
+    padding-left: 1rem;
+    background-color: rgb(255 255 255 / 0.08);
+    text-decoration: none;
+    font-weight: 600;
+    color:"white";
+}
+li:hover{
+    background-color: var(--oro);
+    color: var(--chocolate);
+}
+video{
+    margin-top: 10px;
+    width: 100%;
+    height: 340px;
+    border-radius: 10px;
+    background-color: "black";
+    aspect-ratio:9/16;
+
+}
+video figcaption{
+    margin-top: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
